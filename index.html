@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Divya Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
+<style>
+
+/*======================================
+//--//-->   ABOUT
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skill-mf .progress {
+  /* background-color: #cde1f8; */
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 0;
+  height: .7rem;
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background-color: #ffbd39;
+}
+
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+
+/* project image zoom effect */
+
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+
+</style>
+
+
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Divya Bai B</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+			  <li class="nav-item"><a href="#about-section" class="nav-link"><span>Resume</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Education</span></a></li>
+			  <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+			  <li class="nav-item"><a href="#project-section" class="nav-link"><span>Certificates</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+	  <section id="home-section" class="hero">
+		  <div class="home-slider  owl-carousel">
+	       <div class="slider-item ">
+	      	<div class="overlay"></div>
+	         <div class="container">
+	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/About7.png.jpeg);">
+	          	 <div class="overlay"></div>
+	          	</div>
+		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+		          	<div class="text">
+		          		<span class="subheading">Hello!</span>
+			            <h1 class="mb-4 mt-3">I'm <span>Divya Bai B</span></h1>
+
+						<!-- Element to contain animated typing -->
+						<span id="typing-animation"></span>
+
+						<script>
+
+						// Initialize the typing animation
+						const typingAnimationElement = document.getElementById('typing-animation');
+
+						// Create an array of typing text
+						const typingTexts = [
+						
+						'Software Developer',
+						];
+
+						// Create a function to display the typing animation for a given text
+						function playTypingAnimation(text) {
+						// Loop through each character and add it to the element
+						for (let i = 0; i < text.length; i++) {
+							setTimeout(() => {
+							typingAnimationElement.textContent += text[i];
+							}, i * 200); // Increase the delay to slow down the typing animation
+						}
+
+						// Once the animation is complete, reset the text and start over
+						setTimeout(() => {
+							typingAnimationElement.textContent = '';
+							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+						}, text.length * 200);
+						}
+
+						// Start the typing animation loop
+						playTypingAnimation(typingTexts[0]);
+
+						</script>
+
+						<br>
+						<br>
+			            <!-- <h2>Software Developer</h2> -->
+						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
+						<!-- <br> -->
+			           <p>
+  <a href="https://www.linkedin.com/in/divya-lambani10/" class="btn btn-primary py-3 px-4">LinkedIn</a> 
+  <a href="https://github.com/divyalambani" class="btn btn-dark py-3 px-4">GitHub</a>
+</p>
+
+		            </div>
+		          </div>
+	        	</div>
+	        </div>
+	      </div>
+		</div>
+    </section>
+
+
+
+    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    	<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-stretch">
+				<!-- <div class="row d-flex"> -->
+					<div class="col-md-6 col-lg-5 d-flex">
+						<div class="img-about img d-flex align-items-stretch">
+							<div class="overlay">
+								<div class="row">
+									<div class="col-sm-6 col-md-5">
+									  <div class="about-img">
+										<img src="images/aboutme.png.jpeg" class="img-fluid rounded b-shadow-a" alt="">
+									  </div>
+									</div>
+									<!-- Details next to profile image -->
+									<div class="col-sm-6 col-md-7">
+									  <div class="about-info">
+										<p><span class="title-s">Name: </span> <span>Divya Bai B</span></p>
+										<p><span class="title-s">Job Role: </span> <span>Software Developer</span></p>
+										
+										<p><span class="title-s">Address: </span> <span>Chamarajnagar, India</span></p>
+									  </div>
+									</div>
+								  </div>
+
+								<div class="skill-mf">
+									<p class="title-s">Skills</p>
+									<span>SQL</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>React.js</React></span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>MERN stack</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>HTML</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>CSS</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+						<div class="row justify-content-start pb-3">
+							<div class="col-md-12 heading-section ftco-animate">
+								
+								<h1 class="big">About</h1>
+								<h2 class="mb-4">About Me</h2>
+								
+								<p>Hi, I’m Divya Bai B, a recent MCA graduate from St Joseph Engineering College, Mangalore. I’m passionate about technology, problem-solving, and building impactful digital solutions. My MCA projects gave me hands-on experience in full-stack development, while my journey as an NCC Cadet strengthened my discipline, leadership, and teamwork. I have a strong foundation in HTML, CSS, JavaScript, React.js, Node.js, Express.js, SQL, and MongoDB, with expertise in developing applications using the MERN stack.</p>
+								<ul class="about-info mt-4 px-md-0 px-2">
+									 <li class="d-flex"><span>Profile:</span> <span>Full Stack Web Developer</span></li>
+    <li class="d-flex"><span>Domain:</span> <span>Web Development, MERN Stack, Software Development</span></li>
+    <li class="d-flex"><span>Education:</span> <span>Master of Computer Applications (MCA), St. Joseph Engineering College, Mangalore</span></li>
+    <li class="d-flex"><span>Language:</span> <span>English, Hindi, Kannada</span></li>
+    <li class="d-flex"><span>Technical Skills:</span> <span>MERN Stack, JavaScript, HTML, CSS, Git, REST APIs, SQL, JWT Authentication</span></li>
+    <li class="d-flex"><span>Other Skills:</span> <span>Problem Solving, Communication, Time Management, Leadership </span></li>
+    <li class="d-flex"><span>Interest:</span> <span>Coding, Teaching, Traveling</span></li>
+								</ul>
+							</div>
+						</div>
+
+
+						<div class="counter-wrap ftco-animate d-flex mt-md-3">
+							<div class="text">
+								<p class="mb-4">
+									<span class="number" data-number="3">0</span> <span>+</span>
+									<span>&nbsp; Projects completed</span>
+								</p>
+								<p><a href="https://www.linkedin.com/in/divya-lambani10/" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+
+
+	
+    <section class="ftco-section ftco-no-pb" id="resume-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+          <div class="col-md-10 heading-section text-center ftco-animate">
+          	<h1 class="big big-2">Resume</h1>
+            <h2 class="mb-4">Resume</h2>
+            <p>Aspiring MCA student with interest in software development. Seeking a challenging role in software development to leverage technical proficiency 
+and dedication to contribute to the growth and success of a organization.</p>
+          </div>
+        </div>
+
+		<div class="row">
+			<h1 class="big-4">Experience</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+		 <div class="row">
+  <!-- Internship Project: SmartHire -->
+  <div class="col-md-6">
+    <div class="resume-wrap ftco-animate">
+      <span class="date">2025</span>
+      <h2>Internship Project</h2>
+      <span class="position">Codelab Systems, Mangalore</span>
+      <p class="mt-4">
+        Completed a 3-month internship working on <strong>"SmartHire"</strong>, an AI-powered job portal.
+      </p>
+      <ul>
+        <li>Developed frontend modules using React.js and integrated with backend APIs.</li>
+        <li>Implemented file upload and resume parsing features using Node.js and Multer.</li>
+        <li>Collaborated with a team to build an AI-driven recommendation system using NLP and ML techniques.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- E-Commerce Web Application -->
+  <div class="col-md-6">
+    <div class="resume-wrap ftco-animate">
+      <span class="date">2025</span>
+      <h2>E-Commerce Web Application</h2>
+      <span class="position">MERN Stack Project</span>
+      <p class="mt-4">
+        Developed a feature-rich E-Commerce web platform using MongoDB, Express.js, React.js, and Node.js.
+      </p>
+      <ul>
+        <li>Implemented user and seller registration, login, and profile management functionalities.</li>
+        <li>Enabled users to browse products, view details, and explore similar products and seller information.</li>
+        <li>Managed product CRUD operations and optimized backend APIs for seamless performance.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br><br>
+
+
+		<div class="row">
+			<h1 class="big-4">Education</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+			<div class="row">
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2023-2025</span>
+    					<h2>Master Of Computer Applications</h2>
+    					<span class="position">St Joseph Engineering College,Mangaluru</span>
+    					<p class="mt-4">Grade: First class distinction.</p>
+    				</div>
+    			</div>
+
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2020-2023</span>
+    					<h2>Bachelor Of Science</h2>
+    					<span class="position">Jss College For Women,Mysuru</span>
+    					<p class="mt-4">Grade: First class distinction.</p>
+    				</div>
+				</div>
+    		</div>
+
+    		<div class="row justify-content-center mt-5">
+    			
+    		</div>
+    	</div>
+    </section>
+
+   
+
+   <section class="ftco-section" id="projects-section">
+  <div class="container">
+    <div class="row justify-content-center mb-5 pb-5">
+      <div class="col-md-7 heading-section text-center ftco-animate">
+        <h1 class="big big-2">Projects</h1>
+        <h2 class="mb-4">My Projects</h2>
+        <p>Here are some of the projects I have worked on, showcasing my skills in web development and problem-solving.</p>
+      </div>
+    </div>
+
+    <div class="row d-flex">
+      <!-- Project 1: Ice-Cream Parlor -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="#" class="block-20 zoom-effect" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsJR9vXIas42OpOgf0qEKaNkynYNR3xZ3E1w&s');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="#">Ice-Cream Parlor</a></h3>
+            <p>A simple webpage that helps customers view prices, explore flavors, and check the best-rated products in an ice-cream parlor.<br>
+            <strong>Tech Used:</strong> HTML, CSS, PHP</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Railway Management System -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="#" class="block-20 zoom-effect" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvda2QAhYH4NcARmoHVuFK59lDXGYLZ8d9XA&s');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="#">Railway Management System</a></h3>
+            <p>A system designed to streamline train ticket booking, manage passenger data, and provide efficient services to travelers.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Smart Hire -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry">
+          <a href="#" class="block-20 zoom-effect" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKkS0Iu7nuQbAx4Mb86DjmMaC3-gnP4WWlyA&s');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="#">Smart Hire</a></h3>
+            <p>A role-based AI-powered job portal with dashboards for Admin, Company, and Job Seeker. Features include resume parsing, job matching, automated screening, built-in chat, and analytics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <br>
+
+    <!-- Center align last project -->
+    <div class="row d-flex justify-content-center">
+      <!-- Project 4: E-Commerce Website -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="#" class="block-20 zoom-effect" style="background-image: url('data:image/jpeg;base64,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');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="#">E-Commerce Website (MERN Stack)</a></h3>
+            <p>A feature-rich E-Commerce platform allowing sellers to register, login, manage products, and update profiles. Users can browse and view product details, including seller info and similar products.<br>
+            <strong>Tech Used:</strong> MongoDB, Express.js, React.js, Node.js</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Certificates Section -->
+<section class="ftco-section" id="certificates-section">
+  <div class="container">
+    <div class="row justify-content-center mb-5 pb-5">
+      <div class="col-md-7 heading-section text-center ftco-animate">
+        <h1 class="big big-2">Certificates</h1>
+        <h2 class="mb-4">My Certificates</h2>
+        <p>Here are some certifications that strengthened my technical expertise.</p>
+      </div>
+    </div>
+
+    <div class="row d-flex justify-content-center">
+      <!-- Java Certificate -->
+      <div class="col-md-5 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://drive.google.com/file/d/1n2TyHgTnglyfFbp1KuqVEOxkD5IDc-3P/view?usp=sharing" class="block-20 zoom-effect" 
+             style="background-image: url('images/java.jpg');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="#">Java Programming Certificate</a></h3>
+            <p>Earned certification in Java programming, covering OOP concepts, data structures, and application development.</p>
+          </div>
+        </div>
+      </div>
+	  
+      <!-- UI/UX Certificate -->
+      <div class="col-md-5 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://drive.google.com/file/d/1B5eXLrN5iiI1sLytvUXUPDUto9JyN3y7/view?usp=sharing" class="block-20 zoom-effect" 
+             style="background-image: url('images/ui.jpg');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="#">UI/UX Design Certificate</a></h3>
+            <p>Certified in UI/UX design fundamentals, including wireframing, prototyping, and user-centered design principles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+	
+	 <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+	<div class="row justify-content-center">
+		<div class="col-md-7 ftco-animate text-center">
+			<h2>More Projects on <span>GitHub</span></h2>
+			<div class="heading">
+				<h4>I enjoy building web applications and exploring new technologies</h4>
+				<br>
+				<p>
+					<a href="https://github.com/divyalambani" target="_blank" class="btn btn-primary py-3 px-5">
+						<i class="fab fa-github"></i> Visit My GitHub
+					</a>
+				</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4">Contact Me</h2>
+            <p>Below are the details to reach out to me!</p>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Address</h3>
+	            <p>Dommanagadde Village ,Hanur Taluk, Chamarajnagar District, Cowdalli Post 571444 </p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-phone2"></span>
+          		</div>
+          		<h3 class="mb-4">Contact Number</h3>
+	            <p><a href="tel://0101010101">9380463184</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email Address</h3>
+	            <p><a href="mailto:info@yoursite.com">divyabai1508@gmail.com</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-globe"></span>
+          		</div>
+          		<h3 class="mb-4">Download Resume</h3>
+	            <p><a href="https://drive.google.com/file/d/15FcMwALm-yIZ59_VwKA1mvfGXkZfuIz7/view?usp=sharing">resumelink</a></p>
+	          </div>
+          </div>
+
+		  <div class="container">
+			<br>
+			<br>
+			<!-- <div class="row justify-content-center">
+				<div class="col-md-7 ftco-animate text-center">
+					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
+				</div>
+			</div> -->
+				<br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+					  <li class="ftco-animate normal-txt">Find me on  </li>
+					  
+	<!-- Font Awesome CDN (add in <head> if not already included) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+  <!-- LinkedIn -->
+  <li class="ftco-animate">
+    <a href="https://www.linkedin.com/in/divya-lambani10/" target="_blank">
+      <i class="fab fa-linkedin"></i>
+    </a>
+  </li>
+
+  <!-- GitHub -->
+  <li class="ftco-animate">
+    <a href="https://github.com/divyalambani" target="_blank">
+      <i class="fab fa-github"></i>
+    </a>
+  </li>
+</ul>
+
+				<br>
+		   </div>
+   </div>
+ </section>
+
+
+ 
+	
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+  
+			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
